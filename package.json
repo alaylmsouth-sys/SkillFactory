@@ -6,7 +6,8 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "studio": "remotion studio src/index.ts",
-    "render": "remotion render src/index.ts HelloWorld out/hello.mp4"
+    "render": "remotion render src/index.ts HelloWorld out/hello.mp4",
+    "render:four-soils": "remotion render src/index.ts FourSoils out/four-soils.mp4"
   },
   "repository": {
     "type": "git",
@@ -20,6 +21,8 @@
   },
   "homepage": "https://github.com/alaylmsouth-sys/SkillFactory#readme",
   "dependencies": {
+    "@fontsource/noto-sans-kr": "^5.2.5",
+    "@fontsource/noto-serif-kr": "^5.2.5",
     "@remotion/cli": "^4.0.547",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
